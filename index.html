@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Website Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+      background: #333;
+    }
+    nav ul li {
+      margin: 0;
+    }
+    nav ul li a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      background: #555;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    .column {
+      flex: 1;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .column img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    /* Media Query for mobile */
+    @media (max-width: 768px) {
+      body {
+        font-size: 90%;
+      }
+      nav ul {
+        flex-direction: column;
+      }
+      .container {
+        flex-direction: column;
+      }
+      .column {
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Responsive Website</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="container">
+    <div class="column">
+      <h2>Flower</h2>
+      <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV4QY9_w3P5qpB1db2RqYEhrVRzQhcxREolw&s"alt="">
+      <p>This is a beautiful flower image.</p>
+    </div>
+    <div class="column">
+      <h2>Pet</h2>
+      <img src="https://e7.pngegg.com/pngimages/53/894/png-clipart-dog-pet-vector-material.png" alt="Pet">
+      <p>This is a cute pet image.</p>
+    </div>
+    <div class="column">
+      <h2>Sun</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJuB92SD-ZZjDmgmzAIjeXUh-k20l-E7AHOg&s" alt="Sun">
+      <p>This is a bright sun image.</p>
+    </div>
+    <div class="column">
+      <h2>Moon</h2>
+      <img src="data:image/jpeg;base64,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" alt="Moon">
+      <p>This is a peaceful moon image.</p>
+    </div>
+  </div>
+</body>
+</html>
